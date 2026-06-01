@@ -1,4 +1,4 @@
-import { useUser } from '../../Context/UserContext'
+import { useUser } from '../../context/UserContext'
 import toast from 'react-hot-toast'
 import { logoutService } from '../../services/authServices'
 const UserDropDown = () => {

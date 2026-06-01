@@ -2,7 +2,7 @@ import { Link } from 'react-router'
 import AuthButtons from './AuthButtons'
 import Cart from './Cart'
 import UserDropDown from './UserDropDown'
-import { useUser } from '../../Context/UserContext'
+import { useUser } from '../../context/UserContext'
 const Navbar = () => {
     const { loading, userInfo } = useUser()
 

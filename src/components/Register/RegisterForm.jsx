@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useForm } from 'react-hook-form'
 import { FaEye, FaEyeSlash } from 'react-icons/fa'
 import { registerService } from '../../services/authServices'
-import { useUser } from '../../Context/UserContext'
+import { useUser } from '../../context/UserContext'
 import { Navigate } from 'react-router'
 import toast from 'react-hot-toast'
 

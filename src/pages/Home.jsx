@@ -1,5 +1,5 @@
-import CardProduct from '../Components/CardProduct/CardProduct'
-import { useProduct } from '../Context/ProductContext'
+import CardProduct from '../components/CardProduct/CardProduct'
+import { useProduct } from '../context/ProductContext'
 
 const Home = () => {
     const { products, productsLoading, error } = useProduct()

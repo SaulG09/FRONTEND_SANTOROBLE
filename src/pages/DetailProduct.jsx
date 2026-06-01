@@ -1,7 +1,7 @@
 import { useEffect } from 'react'
-import { useProduct } from '../Context/ProductContext'
+import { useProduct } from '../context/ProductContext'
 import { useParams } from 'react-router'
-import { useCart } from '../Context/CartContext'
+import { useCart } from '../context/CartContext'
 
 const DetailProduct = () => {
     const { id } = useParams()
